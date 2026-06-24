@@ -30,7 +30,7 @@ And build with cmake:
    For fedora:
    `sudo dnf install cmake pkgconf-pkg-config dbus-devel systemd-devel libevdev-devel vulkan-headers vulkan-loader-devel mesa-libGL-devel libX11-devel libXcursor-devel libXext-devel libXinerama-devel libXrandr-devel libXi-devel libXScrnSaver-devel libXtst-devel libxcb-devel libxkbcommon-devel wayland-protocols-devel wayland-devel libffi-devel mesa-libEGL-devel pipewire-devel xcb-util-devel xcb-util-keysyms-devel xcb-util-wm-devel xcb-util-cursor-devel`
 
-Optionally, you can replace dbus with ibus (untested)
+Optionally, you can replace dbus with ibus (TESTING NEEDED)
 
 ### For Windows
 
