@@ -39,4 +39,4 @@ Optionally, you can replace dbus with ibus (TESTING NEEDED)
    A nix flake is provided for anyone who wishes to use it. (TESTING NEEDED)
 
    With Homebrew:
-   `brew install cmake openssl`
+   `brew install cmake openssl libpsl`
