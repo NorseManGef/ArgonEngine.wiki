@@ -7,7 +7,7 @@ It currently supports Linux and Windows (with experimental support for mac).
 Being source based, Argon must be built from source.
 Luckily, building from source is fairly simple.
 
-Clone the repo.
+Clone the repo, and cd into it
 
 Create a build folder:
 `mkdir build`
